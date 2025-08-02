@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+   rel="stylesheet">
+  <title>layout</title>
+  <style>
+    p{
+      font-family:Roboto ,arial;
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+    .kit-cat {
+      width: 100%;
+      border-radius: 3px;
+    }
+    .oliv{
+      font-weight: bold;
+       margin-left: 4px;
+       margin-bottom: 2px;
+    }
+    .mut-photo{
+      margin-right: 2px;
+      margin-left: 4px;
+      width: 100%;
+      border-radius: 27px;
+    }
+    .mutual-fr{
+     margin-top: 10px;
+      margin-left: 10px;
+      color: rgb(96, 96, 96);
+      font-size: 14px;
+      
+    }
+    .friend-button{
+      color: white;
+      background-color: rgb(0, 102, 255);
+      padding-left: 15px;
+      padding-right: 15px;
+      padding-top: 5px;
+      padding-bottom: 5px;
+      border: none;
+      border-radius: 3px;
+      margin-top: 8px;
+      margin-left:5px ;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+    .friend-records{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="friend-records">
+    <div class="friend-record">
+      <div>
+        <img class="kit-cat" src="thumbnails/kitty-cat-kitten-pet-45201.jpeg">
+      </div>
+      <div> <p class="oliv">Oliver</p></div>
+      <div class="details" style="display: grid;
+      grid-template-columns: 40px 1fr;
+      ">
+       
+       <div>  <img class="mut-photo" src="channel picture/channel-2.jpeg" ></div>
+       <div> <p class=" mutual-fr">2 mutual friends</p></div>
+      </div>
+      <div> <button class="friend-button">
+        Add Friend
+      </button></div>
+    </div>
+    <div class="friend-record">
+      <div>
+        <img class="kit-cat" src="channel picture/channel-8.jpeg">
+      </div>
+      <div> <p class="oliv">Oliver</p></div>
+      <div class="details" style="display: grid;
+      grid-template-columns: 40px 1fr;">
+       
+       <div>  <img class="mut-photo" src="channel picture/channel-7.jpeg" ></div>
+       <div> <p class=" mutual-fr">2 mutual friends</p></div>
+      </div>
+      <div> <button class="friend-button">
+        Add Friend
+      </button></div>
+    </div>
+    <div class="friend-record">
+      <div>
+        <img class="kit-cat" src="channel picture/channel-4.jpeg">
+      </div>
+      <div> <p class="oliv">Oliver</p></div>
+      <div class="details" style="display: grid;
+      grid-template-columns: 40px 1fr;
+      ">
+       
+       <div>  <img class="mut-photo" src="channel picture/channel-5.jpeg" ></div>
+       <div> <p class=" mutual-fr">2 mutual friends</p></div>
+      </div>
+      <div> <button class="friend-button">
+        Add Friend
+      </button></div>
+    </div>
+    </div>
+  
+</body>
+
+</html>
